@@ -13,7 +13,7 @@
 
          <colgroup>
              <col width="20%"/>
-             </col>
+             <col/>
          </colgroup>
         <thead>
             <tr>
