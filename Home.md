@@ -16,3 +16,4 @@
 * [[기본 class]]
 * [[input]]
 * [[table]]
+* [[inline/ block]]
