@@ -17,3 +17,4 @@
 * [[input]]
 * [[table]]
 * [[inline/ block]]
+* [[img]]
