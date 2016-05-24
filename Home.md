@@ -18,3 +18,4 @@
 * [[table]]
 * [[inline/ block]]
 * [[img]]
+* [[css]]
